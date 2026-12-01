@@ -6,9 +6,9 @@ take2/s1-great-morning 10.1 11.4 entry inside
 take3/s2-slap-skip 3.1 5.4 slap
 take3/s2-slap-skip 6.4 7.5 dork insert
 take3/s2-slap-skip 9.0 11.1 skip
-take5/a-deflate 2.0 3.2 deflate
+take8/s3-deflate-notice 1.3 2.5 deflate
 take4/s3-deflate-notice 4.3 5.7 rack focus
-take4/s3-deflate-notice 8.3 9.8 her decision
+take8/s3-deflate-notice 8.4 9.9 her decision
 take4/s3-deflate-notice 10.7 11.6 legend drawer
 take7/b-cross 1.7 2.9 she crosses
 take4/s4b-peel 2.2 4.6 peel
