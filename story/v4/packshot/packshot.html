@@ -1,0 +1,39 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&display=swap');
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#1b1f4a;font-family:Montserrat,Arial,sans-serif}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,#343a7d 0%,#1e2253 55%,#12153a 100%)}
+#wrap{position:absolute;left:50%;top:44%;width:980px;transform-origin:50% 60%}
+#wrap svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45))}
+#shine{position:absolute;inset:0;overflow:hidden;mix-blend-mode:screen;pointer-events:none}
+#shine i{position:absolute;top:-20%;width:16%;height:140%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg)}
+#line{position:absolute;left:0;right:0;top:790px;text-align:center;color:#fff;font-weight:800;font-size:64px;letter-spacing:1px}
+#line b{color:#b9a8e6}
+#url{position:absolute;left:0;right:0;top:885px;text-align:center;color:#c9cbe0;font-weight:700;font-size:38px;letter-spacing:3px}
+</style>
+<div id="bg"></div>
+<div id="wrap"><div id="logo"></div><div id="shine"><i></i></div></div>
+<div id="line">Call <b>(720) 618-5310</b></div>
+<div id="url">STICKERMOUNTAIN.COM</div>
+<script>
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const eo=x=>1-Math.pow(1-cl(x),3);
+// press-on: label drops in oversized and tilted, lands, squashes, settles
+window.setT=function(t){
+  const w=document.getElementById('wrap');
+  const p=cl(t/0.28);                    // drop
+  let s=1+ (1-eo(p))*0.9, r=(1-eo(p))*-9, o=cl(t/0.08);
+  const q=t-0.28;                        // squash and settle after landing
+  if(q>0){ const d=Math.exp(-q*9)*Math.cos(q*26); s=1+0.045*d*-1; r=0.9*d; }
+  w.style.opacity=o;
+  w.style.transform=`translate(-50%,-50%) scale(${s}) rotate(${r}deg)`;
+  const sh=cl((t-0.75)/0.7); document.querySelector('#shine i').style.left=(-25+sh*150)+'%';
+  document.querySelector('#shine').style.opacity=(sh>0&&sh<1)?1:0;
+  const l=eo((t-3.45)/0.4), u=eo((t-3.85)/0.4);
+  const L=document.getElementById('line'),U=document.getElementById('url');
+  L.style.opacity=l; L.style.transform=`translateY(${(1-l)*26}px)`;
+  U.style.opacity=u; U.style.transform=`translateY(${(1-u)*20}px)`;
+  const z=1+0.03*cl(t/6.5); document.getElementById('bg').style.transform=`scale(${1+0.06*cl(t/6.5)})`;
+  document.body.style.zoom=1;
+};
+</script>
