@@ -8,9 +8,9 @@ strings-A.mp3  "Labels - Soft Strings Bridge" take A, id 42b89b44-90e1-4d06-9d01
 scratch-A.mp3  "Labels - Needle Scratch" take A, id b67e842c-c1fb-4a37-8241-02d0f72ed63b (take B acbdd23e-c788-46a3-90ed-c469e6c018a1)
 
 Mix v1 (spot-muse-music-v1-720p.mp4), spot time:
-0:00-0:16.0   groove from its start, gain 0.6
+0:00-0:16.0   groove from its start, gain 1.0
 0:16.0        scratch (file 3.0-3.65 s), music cut dead; DORK label touches chest
-0:17.3-0:43.5 strings (file from 2.0 s), gain 0.42, fades in over 1.8 s, out over 0.9 s
+0:17.3-0:43.5 strings (file from 2.0 s), gain 0.26, fades in over 1.8 s, out over 0.9 s
 0:42.75       groove returns from the downbeat at 40.06 s (B section); LEGEND laid on chest
-0:57.05       groove dips to 0.26 under the voiceover, fades out at the end
+0:57.05       groove dips to 0.3 (0.85 before) under the voiceover, fades out at the end
 Scene sound is at 0.6 until the packshot. Placed by timing and levels only, not by ear.
